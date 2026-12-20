@@ -1,56 +1,69 @@
-# harpseal52ytchannel.github.io
+# Harpseal52 Official Channel Hub
 
-Official website for the [@harpseal52](https://www.youtube.com/@harpseal52) YouTube channel: funny baby harp seal clips, gaming videos, and a place to suggest new videos.
+The official static website for [@harpseal52](https://www.youtube.com/@harpseal52), formerly known as **sealplays52**.
 
-**Live site:** https://hashes030692-beep.github.io/harpseal52ytchannel.github.io/ *(enable GitHub Pages to publish)*
+**Live site:** https://hashes030692-beep.github.io/harpseal52ytchannel.github.io/
+
+## About the site
+
+The hub introduces the Harpseal52 channel and its characters, including Yuzetuwong and Project Red-Eye. It contains channel information and direct links to featured YouTube videos.
+
+Harpseal52 produces family-friendly AI-made funny, learning, cartoon, horror, and entertainment content.
 
 ## Features
 
-- **Get a Ticket:** Generates a random 10-digit ticket password (using the browser's secure random generator) with one-click copy.
-- **Suggest a Video:** Submit a video idea with your ticket password.
-- **Baby Harp Seal Club:** Enter a valid 10-digit ticket to join.
-- **Hot Videos:** Links to featured videos on YouTube.
-- **Responsive design:** Dark theme that works on desktop and mobile.
+- Responsive layout for desktop and mobile
+- Light and dark theme support based on the visitor's system preference
+- Section navigation using simple button-style links
+- Direct links to the YouTube channel and featured videos
+- Yuzetuwong, desert, Project Red-Eye, channel information, and links sections
+- No sign-up, account system, server, or browser database
+- No build step or package dependencies
 
-## Project Structure
+## Project structure
 
-```
+```text
 .
-├── index.html   # The entire site: HTML, CSS, and JavaScript in one file
-├── LICENSE      # MIT License
+├── index.html                          # Main GitHub Pages page
+├── Harpseal52 Official Channel Hub.html # Full HTML export
+├── LICENSE                             # MIT License
 └── README.md
 ```
 
-The site is a single static page with no build step and no dependencies.
+Both HTML files contain the site in a single document. `index.html` is the page GitHub Pages serves by default.
 
-## Getting Started
+## Run locally
 
-### Run locally
-
-No installation needed. Clone the repo and open the page:
+No installation is required:
 
 ```bash
 git clone https://github.com/hashes030692-beep/harpseal52ytchannel.github.io.git
 cd harpseal52ytchannel.github.io
-open index.html      # macOS
-# or: xdg-open index.html  (Linux)
-# or: start index.html     (Windows)
+open index.html
 ```
 
-### Deploy with GitHub Pages
+On Linux, use `xdg-open index.html`; on Windows, use `start index.html`. You can also serve the folder with any static server, for example:
 
-1. Go to **Settings → Pages** in this repository.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select the `main` branch and the `/ (root)` folder, then save.
+```bash
+python3 -m http.server 8000
+```
 
-## Notes
+Then visit `http://localhost:8000`.
 
-- The ticket and club features run entirely in the browser. Nothing is stored or sent to a server, so suggestions are shown as confirmations only.
-- The hero image is loaded from an external URL.
+## Update the site
+
+Edit `index.html` to change text, links, sections, or styles. The HTML, CSS, and page markup are kept together in that file.
+
+## Deploy with GitHub Pages
+
+1. Open **Settings → Pages** in this repository.
+2. Under **Build and deployment**, select **Deploy from a branch**.
+3. Choose the `main` branch and the `/ (root)` folder.
+4. Save the settings and wait for GitHub Pages to publish the site.
 
 ## Credits
 
-Channel by [@harpseal52](https://www.youtube.com/@harpseal52) (formerly @sealplays52).
+Channel and characters: [@harpseal52](https://www.youtube.com/@harpseal52).
 
 ## License
 
